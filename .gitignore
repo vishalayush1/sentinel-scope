@@ -1,0 +1,23 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+sentinel-scope
+sentinel_tests
+
+# IDE files
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Sample reports
+reports/
+*.report.json
+*.report.md
